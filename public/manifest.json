@@ -1,0 +1,14 @@
+{
+  "name": "Fichas RPG",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "author": "Você",
+  "description": "Sistema de fichas de personagem com Vida, Sanidade e Perícias.",
+  "action": {
+    "title": "Fichas RPG",
+    "icon": "/icon.svg",
+    "popover": "/index.html",
+    "height": 720,
+    "width": 420
+  }
+}
